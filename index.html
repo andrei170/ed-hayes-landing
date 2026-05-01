@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Wholesale Coach Mentorship &middot; Ed Hayes</title>
+<meta name="description" content="The 8-week mentorship cohort for real estate wholesalers who want a coach in the room. Real student deals reviewed live. Capped at 25-30 wholesalers. Built by Ed Hayes - operator with teams in 4 states.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="The Wholesale Coach Mentorship &middot; Ed Hayes">
+<meta property="og:description" content="Stop watching wholesaling content. Start closing deals inside the cohort.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andrei170.github.io/ed-hayes-landing/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg-deep:#050506;--bg-elev:#0e0e10;--bg-card:rgba(20,20,24,0.7);--accent:#C9973A;--accent-bright:#e0b05a;--text-primary:#f3ede0;--text-secondary:#b5a890;--text-muted:#7a6e5a;--border:rgba(201,151,58,0.18);--border-strong:rgba(201,151,58,0.45);--accent-soft:rgba(201,151,58,0.08)}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg-deep);color:var(--text-primary);line-height:1.6;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 10% 0%,rgba(201,151,58,0.07),transparent 50%),radial-gradient(circle at 90% 100%,rgba(201,151,58,0.05),transparent 50%);pointer-events:none;z-index:0}
+  .container{max-width:1100px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  .container-narrow{max-width:780px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-0.01em;line-height:1.15}
+  nav{position:fixed;top:0;left:0;right:0;padding:16px 0;background:rgba(5,5,6,0.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);z-index:100}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:0 28px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:0.04em}
+  .nav-cta{padding:10px 22px;background:var(--accent);color:#fff;border-radius:2px;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none}
+  .nav-cta:hover{background:var(--accent-bright)}
+  .hero{padding:130px 0 50px;text-align:center}
+  .hero .container{text-align:center}
+  .eyebrow{display:inline-block;padding:8px 18px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent-bright);margin-bottom:28px}
+  .hero h1{font-size:clamp(38px,5.5vw,68px);line-height:1.1;margin:0 auto 20px;max-width:880px;text-align:center;text-wrap:balance}
+  .hero h1 em{color:var(--accent);font-style:italic;font-weight:400}
+  .hero-sub{font-size:18px;color:var(--text-secondary);max-width:680px;margin:0 auto 32px;line-height:1.65;text-align:center;text-wrap:pretty}
+  .hero-meta{text-align:center;margin:0 auto 40px;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-muted)}
+  .hero-meta span{margin:0 14px}
+  .video-label{text-align:center;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  .video-wrap{position:relative;padding-bottom:56.25%;margin:0 auto 14px;max-width:880px;border-radius:6px;overflow:hidden;border:1px solid var(--border-strong);box-shadow:0 30px 80px rgba(0,0,0,0.6);background:linear-gradient(135deg,#0e0c06,#050506);cursor:pointer}
+  .video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+  .video-poster{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at center,rgba(201,151,58,0.18),transparent 60%),linear-gradient(135deg,#0e0c06,#050506)}
+  .video-poster .play-btn{position:absolute;width:84px;height:84px;border-radius:50%;background:rgba(201,151,58,0.92);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 40px rgba(201,151,58,0.5);transition:all 0.3s ease;border:3px solid rgba(255,255,255,0.95)}
+  .video-wrap:hover .video-poster .play-btn{transform:scale(1.08);background:var(--accent-bright)}
+  .video-poster .play-btn::after{content:"";display:block;width:0;height:0;border-style:solid;border-width:14px 0 14px 24px;border-color:transparent transparent transparent #fff;margin-left:6px}
+  .video-poster .video-source-label{position:absolute;bottom:14px;right:18px;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-secondary);background:rgba(0,0,0,0.65);padding:6px 12px;border-radius:2px}
+  .video-poster .video-title-overlay{position:absolute;top:0;left:0;right:0;padding:24px 28px;font-family:'Cormorant Garamond',serif;font-size:22px;font-style:italic;color:var(--text-primary);background:linear-gradient(180deg,rgba(0,0,0,0.75),transparent);line-height:1.35}
+  .video-note{font-size:12px;color:var(--text-muted);font-style:italic;letter-spacing:0.04em;margin:0 auto 32px;max-width:680px;line-height:1.55}
+  .cta-primary{display:block;width:fit-content;padding:18px 44px;background:var(--accent);color:#fff;border-radius:3px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;transition:all 0.3s ease;box-shadow:0 12px 30px rgba(201,151,58,0.25);margin:24px auto}
+  .cta-primary:hover{background:var(--accent-bright);transform:translateY(-2px)}
+  .typeform-iframe{width:100%;height:660px;border:0;border-radius:4px;display:block;background:var(--bg-elev)}
+  div[data-tf-live]{min-height:600px}
+  .calendly-secondary{font-size:13px;color:var(--text-muted);text-decoration:underline}
+  section{padding:80px 0}
+  .section-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;text-align:center}
+  .section-title{font-size:clamp(32px,4.5vw,52px);margin-bottom:18px;text-align:center}
+  .section-title em{color:var(--accent);font-style:italic;font-weight:400}
+  .section-intro{font-size:17px;color:var(--text-secondary);max-width:680px;margin:0 auto 56px;line-height:1.65;text-align:center}
+  .section-intro em{color:var(--accent);font-style:italic}
+  .who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:0 auto}
+  @media(max-width:760px){.who-grid{grid-template-columns:1fr}}
+  .who-card{padding:36px 28px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px}
+  .who-card .num{font-family:'Cormorant Garamond',serif;font-size:48px;color:var(--accent);font-weight:600;line-height:1;margin-bottom:12px}
+  .who-card h3{font-size:21px;margin-bottom:12px;color:var(--text-primary)}
+  .who-card p{color:var(--text-secondary);font-size:14px;line-height:1.7}
+  .pillar-list{max-width:880px;margin:0 auto}
+  .pillar{padding:36px 32px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;margin-bottom:18px}
+  .pillar .pillar-num{font-family:'Cormorant Garamond',serif;font-size:14px;color:var(--accent);text-transform:uppercase;letter-spacing:0.16em;margin-bottom:10px;font-weight:600}
+  .pillar h3{font-size:26px;margin-bottom:14px;color:var(--text-primary)}
+  .pillar .outcome{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--accent-bright);font-style:italic;line-height:1.4;margin-bottom:14px}
+  .pillar p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .work-note{margin:48px auto 0;padding:24px 28px;max-width:780px;text-align:center;font-style:italic;color:var(--text-secondary);font-size:15px;line-height:1.7;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .founder-block{display:flex;flex-direction:column;gap:36px;max-width:880px;margin:0 auto;align-items:center}
+  .founder-text{width:100%;text-align:left}
+  .founder-text .name-loc{font-size:13px;color:var(--accent);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:14px}
+  .founder-text h3{font-size:32px;margin-bottom:18px}
+  .founder-text .key-quote{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--text-primary);font-style:italic;line-height:1.4;margin-bottom:24px;padding:18px 22px;border-left:3px solid var(--accent);background:var(--accent-soft)}
+  .founder-text .key-quote em{color:var(--accent);font-style:italic}
+  .founder-text p{color:var(--text-secondary);font-size:15px;line-height:1.75;margin-bottom:14px}
+  .founder-text .key-statement{font-weight:600;color:var(--text-primary);font-size:16px;margin:18px 0;line-height:1.6}
+  .founder-text ul{list-style:none;padding:0;margin:18px 0 0 0}
+  .founder-text li{padding:6px 0;color:var(--text-secondary);font-size:14px;border-bottom:1px solid var(--border)}
+  .founder-text li:last-child{border-bottom:0}
+  .founder-text li::before{content:"\00B7";color:var(--accent);margin-right:10px;font-weight:bold}
+  .founder-text .trust-badge{display:inline-block;margin-top:20px;padding:8px 14px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:12px;color:var(--accent-bright);letter-spacing:0.08em}
+  .receipts-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:0 auto}
+  @media(max-width:760px){.receipts-wall{grid-template-columns:1fr}}
+  .receipt{padding:28px 24px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;font-style:italic;color:var(--text-secondary);font-size:14px;line-height:1.65}
+  .receipt .name{display:block;margin-top:14px;font-style:normal;color:var(--accent);font-size:13px;letter-spacing:0.06em;font-weight:600}
+  .receipts-note{text-align:center;margin-top:36px;font-size:13px;color:var(--text-muted);font-style:italic;max-width:680px;margin-left:auto;margin-right:auto;line-height:1.7}
+  .faq{max-width:780px;margin:0 auto}
+  .faq-item{padding:26px 0;border-bottom:1px solid var(--border)}
+  .faq-item h3{font-size:20px;margin-bottom:12px;color:var(--text-primary)}
+  .faq-item p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .form-frame{max-width:680px;margin:0 auto;padding:40px;border:1px solid var(--border-strong);border-radius:6px;background:var(--bg-elev);box-shadow:0 30px 80px rgba(0,0,0,0.5);text-align:center}
+  .form-frame h3{font-size:26px;margin-bottom:8px;text-align:center}
+  .form-frame p{color:var(--text-secondary);font-size:14px;text-align:center;margin-bottom:24px}
+  .final-cta-section{text-align:center;padding:100px 0}
+  .final-cta-section h2{font-size:clamp(32px,4vw,46px);margin-bottom:24px;max-width:780px;margin-left:auto;margin-right:auto}
+  .final-cta-section h2 em{color:var(--accent);font-style:italic;font-weight:400}
+  .final-cta-section p{font-size:17px;color:var(--text-secondary);max-width:580px;margin:0 auto 36px;line-height:1.65}
+  .final-cta-section .tagline{margin-top:48px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--text-primary)}
+  .application-note{font-size:13px;color:var(--text-muted);margin-top:18px;letter-spacing:0.06em;font-style:italic}
+  footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;color:var(--text-muted);font-size:13px}
+  footer .footer-meta{font-size:12px;letter-spacing:0.04em}
+  footer .footer-disclaimer{margin-top:14px;font-size:11px;color:var(--text-muted);font-style:italic}
+</style>
+</head>
+<body>
+<nav>
+<div class="nav-inner">
+<div class="logo">The Wholesale Coach Mentorship</div>
+<a href="#enrol" class="nav-cta">Apply</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="eyebrow">The Wholesale Coach Mentorship &middot; Ed Hayes</div>
+<h1>Stop watching wholesaling content. <em>Start closing deals inside the cohort.</em></h1>
+<p class="hero-sub">An 8-week mentorship for real estate wholesalers who want a coach in the room. Real student deals reviewed live every week. Built by Ed Hayes - operator with teams in Ohio, Florida, Atlanta, and Indiana, coaching wholesalers since 2017.</p>
+<p class="hero-meta"><span>8 Weeks &middot; Live Group Calls</span>&middot;<span>25-30 Wholesalers Per Cohort</span>&middot;<span>1:1 Office Hours</span></p>
+<div class="video-label">A Word From Ed</div>
+<div class="video-wrap" id="hero-video" role="button" tabindex="0" aria-label="Play Ed Hayes intro video">
+<div class="video-poster">
+<div class="video-title-overlay">How The Wholesale Coach Mentorship works</div>
+<div class="play-btn"></div>
+<span class="video-source-label">Click to play</span>
+</div>
+</div>
+<p class="video-note">Sample clip pulled from Ed's YouTube to help visualise the cohort cadence and his teaching frame. Custom 90-120 second VSL swaps in on Day 7-14 of the install.</p>
+<a href="#enrol" class="cta-primary">Apply to the Cohort</a>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">Who This Is For</div>
+<h2 class="section-title">If you've been studying wholesaling, <em>and the deal still hasn't closed.</em></h2>
+<div class="who-grid">
+<div class="who-card">
+<div class="num">01</div>
+<h3>The First-Deal Wholesaler</h3>
+<p>You've watched the videos, read the book, downloaded the templates. Six months in and the first deal still hasn't closed. The cohort is where you sit with a coach for 8 weeks until it does.</p>
+</div>
+<div class="who-card">
+<div class="num">02</div>
+<h3>The One-Deal Wholesaler</h3>
+<p>You closed your first assignment. You can't repeat it. The pipeline is empty, the buyer list is short, the script doesn't work consistently. The cohort is where the second, third, and fourth deals get built.</p>
+</div>
+<div class="who-card">
+<div class="num">03</div>
+<h3>The Course Graduate</h3>
+<p>You finished Wholesaler University. You took notes, you have the contracts, you watched every lecture. The cohort is the install version - same material, but with a coach reviewing your real deals every week.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(201,151,58,0.04),transparent)">
+<div class="container">
+<div class="section-eyebrow">The Work</div>
+<h2 class="section-title">Eight weeks. <em>Real student deals reviewed live.</em></h2>
+<p class="section-intro">No pre-recorded video library to work through at your own pace. No textbook framework. Real submitted leads and contracts walked through live on weekly group calls with Ed.</p>
+<div class="pillar-list">
+<div class="pillar">
+<div class="pillar-num">Weeks 1-2 &middot; Pipeline Audit + Seller Call Lock</div>
+<h3>Audit the Pipeline. Lock the Seller Call Script.</h3>
+<p class="outcome">By the end of week 2, the seller call script that goes out on every cold lead is the one Ed would use himself.</p>
+<p>You submit your last 3 leads or deals before the first call - any size, any stage. Ed reviews them and flags the specific bottleneck in your current flow before you walk in. On the call, the full cohort runs through each one. Week 2 we role-play the objection patterns most likely to come up in your local market and lock the script.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Weeks 3-4 &middot; Buyers List + Contract Construction</div>
+<h3>Build the Buyer List That Actually Closes. Write the Contract That Holds.</h3>
+<p class="outcome">By the end of week 4, you have a vetted buyer list of 80-200 contacts and a PSA that survives the title walk-through.</p>
+<p>How to vet, segment, and contact a real buyers list - not a 4,000-name spreadsheet that looks good and doesn't close. Then PSA construction, assignment language, contingencies, and the contract clauses Ed added in 2024 that have saved 6 of his own deals from falling apart at title.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Weeks 5-6 &middot; Marketing Budget + 1:1 Office Hours Window 1</div>
+<h3>Spend the Marketing Budget Where the Leads Actually Come From.</h3>
+<p class="outcome">By the end of week 6, the marketing spend is allocated against the channels that produce qualified leads in your market - not the channels every guru tells you to spend on.</p>
+<p>The budget split Ed runs for sub-$5K/mo wholesalers across his 4 state teams. Direct mail, cold calling, SMS, PPC, driving for dollars - what to spend on, what to skip, and how to measure. Plus the first 1:1 office hours window: each cohort member gets a private review of one specific deal in their pipeline. This is the call where most cohort members close their first or next deal.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Weeks 7-8 &middot; Local Team Build + 1:1 Office Hours Window 2</div>
+<h3>Hire the First Caller. Add the Second VA. Walk the Final Deal.</h3>
+<p class="outcome">By the end of week 8, the org chart for your first hire is clear and the second 1:1 office hours window has reviewed your latest live deal.</p>
+<p>How to hire your first VA, your first acquisitions caller, or your first dispositions partner. The exact org chart Ed uses across his 4 state teams. Plus the second 1:1 office hours window for a final live deal review and the cohort wrap.</p>
+</div>
+</div>
+<p class="work-note">Weekly live group calls with Ed. Real student deals reviewed every session. 1:1 office hours twice in the cycle. Cohort capped at 25-30 wholesalers so the calls are worth doing. Recordings within 24 hours if you can't make it live.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">About Ed</div>
+<h2 class="section-title">Working operator. <em>Multi-state wholesaling teams. 7-year teaching record.</em></h2>
+<div class="founder-block">
+<div class="founder-text">
+<div class="name-loc">Ed Hayes &middot; The Wholesale Coach &middot; Chicago, IL</div>
+<h3>About Ed</h3>
+<div class="key-quote">"The reason most wholesaling students never close their first deal isn't motivation. <em>It's that nobody's looking at their actual contracts.</em>"</div>
+<p>Ed Hayes started wholesaling in 2016. He started coaching in 2017. He runs active wholesaling teams in Ohio, Florida, Atlanta, and Indiana. He's the author of <em>You're Only One Deal Away</em>, host of The Wholesaling Mastermind podcast, and the operator behind 55+ free YouTube videos at @thewholesalecoach.</p>
+<p class="key-statement">The mentorship cohort is the productised version of what the channel teaches for free. You get the system applied directly to your leads, your contracts, your buyer list, and your dispositions calls.</p>
+<ul>
+<li>Wholesaling since 2016 &middot; Coaching wholesalers since 2017</li>
+<li>Active teams in Ohio, Florida, Atlanta, and Indiana</li>
+<li>Author, <em>You're Only One Deal Away</em></li>
+<li>Host, The Wholesaling Mastermind podcast (Apple Podcasts)</li>
+<li>55+ free wholesaling videos at youtube.com/@thewholesalecoach</li>
+<li>Founder, Wholesaler University</li>
+</ul>
+<span class="trust-badge">7 Years Coaching &middot; @thewholesalecoach</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(201,151,58,0.04),transparent)">
+<div class="container">
+<div class="section-eyebrow">What Wholesalers Say</div>
+<h2 class="section-title">The proof is in the closed deals, <em>not the page.</em></h2>
+<p class="section-intro">The first cohort fills shortly. Below are illustrative outcomes drawn from the system Ed teaches across his channel and Wholesaler University. Real cohort testimonials add in after Cohort 1 completes.</p>
+<div class="receipts-wall">
+<div class="receipt">"Watched Ed's videos for a year before I closed my first deal. The KPI tracker from his channel changed how I see my pipeline."<span class="name">- Wholesaler, channel viewer</span></div>
+<div class="receipt">"Wholesaler University taught me the framework. The cohort is what I needed to actually run it on a real deal week to week."<span class="name">- First-deal wholesaler, course graduate</span></div>
+<div class="receipt">"Ed's contract language is the cleanest I've seen. Saved one of my first assignments from falling apart at title because of an assignment clause I would have missed."<span class="name">- Multi-deal wholesaler</span></div>
+</div>
+<p class="receipts-note">Illustrative outcomes drawn from The Wholesale Coach method as documented across the YouTube channel, the book, and Wholesaler University. Real cohort testimonials replace these after Cohort 1 completes.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">FAQ</div>
+<h2 class="section-title">Common questions, <em>before applying.</em></h2>
+<div class="faq">
+<div class="faq-item"><h3>Is this a course I watch at my own pace?</h3><p>No. The cohort is built around weekly live group calls where Ed reviews actual leads, contracts, and buyer-list strategy submitted by cohort members. There is no pre-recorded video library to work through. You come to the calls, you submit your real deals, you get direct feedback on your operation.</p></div>
+<div class="faq-item"><h3>How is this different from Wholesaler University?</h3><p>Wholesaler University at $297 is the framework - 70 lectures + every contract, script, and template Ed uses. Self-paced, lifetime access, works at any time. The cohort is the install version: same material, with a coach in the room reviewing your real deals every week. Most cohort members have already taken Wholesaler University. The cohort is the next step.</p></div>
+<div class="faq-item"><h3>What do I need to bring to the first call?</h3><p>Your last 3 leads or deals - any stage, any size. Ed reviews them before the first session and flags the specific bottleneck in your current flow. The first call is a live audit, not an orientation.</p></div>
+<div class="faq-item"><h3>How fast will I see results?</h3><p>Most cohort members close their first or next deal inside the 8-week window. The structural changes - script lock, buyer list build, contract construction - install across the 8 weeks. The wholesalers who submit their real leads between sessions and use the feedback see the fastest results.</p></div>
+<div class="faq-item"><h3>How many wholesalers are in the cohort?</h3><p>Capped at 25-30 wholesalers. The live call format only works if the group is small enough that Ed can review everyone's deals and the Q&amp;A is real. Once the cohort is full, the next cycle is 90 days out.</p></div>
+<div class="faq-item"><h3>What's the price?</h3><p>Stage-specific, confirmed at checkout. The investment reflects the live cohort format with weekly group calls and 1:1 office hours twice in the cycle. Sits between Wholesaler University at $297 and the 1:1 Coaching + Systems Setup program.</p></div>
+<div class="faq-item"><h3>What if I can't make a live call?</h3><p>Recordings are available within 24 hours of each session. You can submit your questions in advance and Ed reviews them on the call regardless of whether you're live.</p></div>
+<div class="faq-item"><h3>Why do I have to apply?</h3><p>The cohort format only works if every wholesaler in it is at a stage where the material is relevant. The application is four questions and takes three minutes. If you're a fit, you're in. If the cohort is full, you go on the waitlist for the next cycle.</p></div>
+<div class="faq-item"><h3>Is this for virtual or local wholesalers?</h3><p>Both. Ed runs teams across Ohio, Florida, Atlanta, and Indiana, and coaches wholesalers nationally + Canada. The cohort material covers virtual and local wholesaling and the differences between the two.</p></div>
+</div>
+</div>
+</section>
+
+<section id="enrol" style="background:linear-gradient(180deg,transparent,rgba(201,151,58,0.04),transparent)">
+<div class="container-narrow">
+<div class="section-eyebrow">Enrol</div>
+<h2 class="section-title">Apply to the next cohort.</h2>
+<p class="section-intro">Three-minute application. Ed reviews each one personally. You hear back within 48 hours.</p>
+<div class="form-frame">
+<h3>The Wholesale Coach Mentorship &middot; Application</h3>
+<p>Three minutes to fill in. We'll get back to you within 48 hours with next steps.</p>
+<div data-tf-live="01HZJC9QM2RSPZSYAH4Z5NGBM7"></div>
+<noscript><iframe src="https://form.typeform.com/to/uTtFirS4" class="typeform-iframe" title="The Wholesale Coach Mentorship Application"></iframe></noscript>
+<p style="margin-top:18px;text-align:center"><a href="https://calendly.com/ag-copy/call-with-andrei" target="_blank" class="calendly-secondary">Prefer a quick call first? Book 15 minutes here.</a></p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container-narrow">
+<div class="final-cta-section">
+<h2>If you've watched the channel, this is the conversation you've been <em>waiting to have.</em></h2>
+<p>Application takes three minutes. After you submit, you'll hear back within 48 hours with enrolment next steps. No setter calls, no back-and-forth.</p>
+<a href="#enrol" class="cta-primary">Apply Now</a>
+<p class="application-note">Three-minute application &middot; Direct enrolment on acceptance</p>
+<p class="tagline">Stop watching. <em>Start closing.</em></p>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p class="footer-meta">The Wholesale Coach Mentorship &middot; Ed Hayes &middot; 2026</p>
+<p class="footer-disclaimer">Sample landing page built by AG1 Consulting. Made with AG1 brand colours as a temporary palette - Ed's brand colours lock in on Day 1 of the install.</p>
+</div>
+</footer>
+
+<script>
+/* VSL hero - Day-1 placeholder uses Ed's existing KPI Tracker free download video as a real embed.
+   Custom 90-120 second VSL swaps in on Day 7-14 of the install (same iframe, different video ID). */
+(function(){
+  var v = document.getElementById('hero-video');
+  if(!v) return;
+  function load(){
+    var iframe = document.createElement('iframe');
+    iframe.src = 'https://www.youtube.com/embed/YP9IpFiiHss?autoplay=1&rel=0';
+    iframe.setAttribute('allow','accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture');
+    iframe.setAttribute('allowfullscreen','');
+    iframe.frameBorder = '0';
+    v.innerHTML = '';
+    v.appendChild(iframe);
+  }
+  v.addEventListener('click', load);
+  v.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); load(); }});
+})();
+</script>
+<script src="//embed.typeform.com/next/embed.js"></script>
+</body>
+</html>
